@@ -1,0 +1,2 @@
+[05-Jun-2025 22:45:34 UTC] PHP Fatal error:  Trait "App\Traits\Response\HasApiResponse" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Controllers/Controller.php on line 12
+[04-Aug-2025 11:26:50 UTC] PHP Fatal error:  Trait "App\Traits\Response\HasApiResponse" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Controllers/Controller.php on line 10

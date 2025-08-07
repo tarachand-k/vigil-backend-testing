@@ -1,0 +1,36 @@
+[16-May-2025 02:01:24 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home1/aihika/public_html/vigil-frontend/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/tests/Unit/ExampleTest.php on line 7
+[18-May-2025 02:31:21 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home1/aihika/public_html/vigil-frontend/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/tests/Unit/ExampleTest.php on line 7
+[03-Jun-2025 02:08:48 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home1/aihika/public_html/vigil-frontend-testing/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/tests/Unit/ExampleTest.php on line 7
+[23-Jun-2025 08:12:54 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home1/aihika/public_html/vigil-frontend-testing/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/tests/Unit/ExampleTest.php on line 7
+[20-Jul-2025 19:18:19 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home1/aihika/public_html/vigil-frontend-testing/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/tests/Unit/ExampleTest.php on line 7
+[25-Jul-2025 05:04:31 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home1/aihika/public_html/vigil-frontend-testing/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/tests/Unit/ExampleTest.php on line 7
+[25-Jul-2025 05:51:34 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home1/aihika/public_html/vigil-frontend-testing/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/tests/Unit/ExampleTest.php on line 7
+[01-Aug-2025 05:41:23 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home1/aihika/public_html/vigil-frontend-testing/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/tests/Unit/ExampleTest.php on line 7
+[04-Aug-2025 19:14:14 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home1/aihika/public_html/vigil-frontend-testing/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/tests/Unit/ExampleTest.php on line 7

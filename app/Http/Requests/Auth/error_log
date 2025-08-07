@@ -1,0 +1,16 @@
+[08-Jun-2025 06:41:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/Auth/ForgotPasswordRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/Auth/ForgotPasswordRequest.php on line 7
+[08-Jun-2025 11:34:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/Auth/ChangePasswordRequest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/Auth/ChangePasswordRequest.php on line 8
+[08-Jun-2025 15:35:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/Auth/ResetPasswordRequest.php:9
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/Auth/ResetPasswordRequest.php on line 9
+[28-Jun-2025 21:18:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/Auth/LoginRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/Auth/LoginRequest.php on line 7

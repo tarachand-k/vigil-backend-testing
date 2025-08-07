@@ -1,0 +1,172 @@
+[19-May-2025 19:04:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend/database/migrations/2024_01_01_000006_create_servers_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/database/migrations/2024_01_01_000006_create_servers_table.php on line 7
+[27-May-2025 13:28:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2025_05_05_120500_create_personal_access_tokens_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2025_05_05_120500_create_personal_access_tokens_table.php on line 7
+[27-May-2025 14:19:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/0001_01_01_000002_create_jobs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/0001_01_01_000002_create_jobs_table.php on line 7
+[27-May-2025 14:20:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000010_create_services_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000010_create_services_table.php on line 7
+[29-May-2025 13:09:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2025_05_05_120500_create_personal_access_tokens_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2025_05_05_120500_create_personal_access_tokens_table.php on line 7
+[29-May-2025 15:10:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/0001_01_01_000002_create_jobs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/0001_01_01_000002_create_jobs_table.php on line 7
+[29-May-2025 17:11:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000010_create_services_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000010_create_services_table.php on line 7
+[30-May-2025 01:10:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000012_create_system_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000012_create_system_settings_table.php on line 7
+[01-Jun-2025 01:23:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2025_05_05_120500_create_personal_access_tokens_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2025_05_05_120500_create_personal_access_tokens_table.php on line 7
+[24-Jul-2025 10:12:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000002_create_password_history_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000002_create_password_history_table.php on line 7
+[25-Jul-2025 03:35:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000009_create_file_scans_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000009_create_file_scans_table.php on line 7
+[25-Jul-2025 03:58:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000008_create_server_ports_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000008_create_server_ports_table.php on line 7
+[25-Jul-2025 04:06:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000010_create_services_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000010_create_services_table.php on line 7
+[25-Jul-2025 04:25:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000005_create_app_types_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000005_create_app_types_table.php on line 7
+[25-Jul-2025 04:27:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2025_05_05_120500_create_personal_access_tokens_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2025_05_05_120500_create_personal_access_tokens_table.php on line 7
+[25-Jul-2025 04:30:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/0001_01_01_000002_create_jobs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/0001_01_01_000002_create_jobs_table.php on line 7
+[25-Jul-2025 04:30:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000003_create_licenses_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000003_create_licenses_table.php on line 7
+[25-Jul-2025 04:36:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000009_create_file_scans_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000009_create_file_scans_table.php on line 7
+[25-Jul-2025 04:45:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000003_create_licenses_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000003_create_licenses_table.php on line 7
+[25-Jul-2025 04:46:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000000_create_clients_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000000_create_clients_table.php on line 7
+[25-Jul-2025 04:52:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000006_create_servers_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000006_create_servers_table.php on line 7
+[25-Jul-2025 04:52:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000004_create_server_types_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000004_create_server_types_table.php on line 7
+[25-Jul-2025 04:55:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000012_create_system_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000012_create_system_settings_table.php on line 7
+[25-Jul-2025 05:02:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2025_05_05_120500_create_personal_access_tokens_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2025_05_05_120500_create_personal_access_tokens_table.php on line 7
+[25-Jul-2025 05:03:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2025_05_19_120150_create_certificates_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2025_05_19_120150_create_certificates_table.php on line 7
+[25-Jul-2025 05:10:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000001_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000001_create_users_table.php on line 7
+[25-Jul-2025 05:14:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000004_create_server_types_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000004_create_server_types_table.php on line 7
+[25-Jul-2025 05:15:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000011_create_activity_logs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000011_create_activity_logs_table.php on line 7
+[25-Jul-2025 05:16:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000011_create_activity_logs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000011_create_activity_logs_table.php on line 7
+[25-Jul-2025 05:17:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000000_create_clients_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000000_create_clients_table.php on line 7
+[25-Jul-2025 05:20:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000002_create_password_history_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000002_create_password_history_table.php on line 7
+[25-Jul-2025 05:48:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000007_create_server_pairs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000007_create_server_pairs_table.php on line 7
+[25-Jul-2025 05:51:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000007_create_server_pairs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000007_create_server_pairs_table.php on line 7
+[25-Jul-2025 06:11:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000005_create_app_types_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000005_create_app_types_table.php on line 7
+[25-Jul-2025 06:54:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2025_05_19_120150_create_certificates_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2025_05_19_120150_create_certificates_table.php on line 7
+[25-Jul-2025 07:02:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/0001_01_01_000001_create_cache_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/0001_01_01_000001_create_cache_table.php on line 7
+[25-Jul-2025 07:08:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000006_create_servers_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000006_create_servers_table.php on line 7
+[25-Jul-2025 07:48:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000008_create_server_ports_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000008_create_server_ports_table.php on line 7
+[25-Jul-2025 08:18:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/0001_01_01_000002_create_jobs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/0001_01_01_000002_create_jobs_table.php on line 7
+[25-Jul-2025 09:33:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000001_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000001_create_users_table.php on line 7
+[25-Jul-2025 10:23:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000012_create_system_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000012_create_system_settings_table.php on line 7
+[25-Jul-2025 12:42:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/0001_01_01_000001_create_cache_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/0001_01_01_000001_create_cache_table.php on line 7
+[25-Jul-2025 12:42:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000010_create_services_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/database/migrations/2024_01_01_000010_create_services_table.php on line 7

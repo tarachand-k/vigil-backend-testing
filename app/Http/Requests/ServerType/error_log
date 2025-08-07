@@ -1,0 +1,8 @@
+[08-Jun-2025 09:31:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/ServerType/UpdateServerTypeRequest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/ServerType/UpdateServerTypeRequest.php on line 8
+[08-Jun-2025 10:44:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/ServerType/CreateServerTypeRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/ServerType/CreateServerTypeRequest.php on line 7

@@ -1,0 +1,12 @@
+[05-Jun-2025 20:18:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Console\Command" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Console/Commands/BackupDatabase.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Console/Commands/BackupDatabase.php on line 10
+[12-Jul-2025 13:05:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Console\Command" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Console/Commands/SendPasswordExpiryNotifications.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Console/Commands/SendPasswordExpiryNotifications.php on line 8
+[04-Aug-2025 21:31:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Console\Command" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Console/Commands/BackupDatabase.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Console/Commands/BackupDatabase.php on line 10

@@ -1,0 +1,4 @@
+[08-Jun-2025 10:19:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/SystemSetting/UpdateSystemSettingRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/SystemSetting/UpdateSystemSettingRequest.php on line 7

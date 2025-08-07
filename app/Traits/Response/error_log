@@ -1,0 +1,4 @@
+[05-Jun-2025 18:21:59 UTC] PHP Fatal error:  Trait "App\Traits\Response\HasBaseResponse" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Traits/Response/HasExceptionResponse.php on line 9
+[05-Jun-2025 23:03:08 UTC] PHP Fatal error:  Trait "App\Traits\Response\HasBaseResponse" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Traits/Response/HasApiResponse.php on line 11
+[04-Aug-2025 13:27:06 UTC] PHP Fatal error:  Trait "App\Traits\Response\HasBaseResponse" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Traits/Response/HasExceptionResponse.php on line 9
+[04-Aug-2025 21:25:47 UTC] PHP Fatal error:  Trait "App\Traits\Response\HasBaseResponse" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Traits/Response/HasApiResponse.php on line 11

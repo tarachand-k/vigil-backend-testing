@@ -1,0 +1,8 @@
+[08-Jun-2025 11:30:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/AppType/UpdateAppTypeRequest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/AppType/UpdateAppTypeRequest.php on line 8
+[08-Jun-2025 16:55:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/AppType/CreateAppTypeRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/AppType/CreateAppTypeRequest.php on line 7

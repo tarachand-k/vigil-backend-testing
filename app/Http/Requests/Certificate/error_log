@@ -1,0 +1,8 @@
+[08-Jun-2025 07:52:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/Certificate/CreateCertificateRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/Certificate/CreateCertificateRequest.php on line 7
+[08-Jun-2025 12:42:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/Certificate/UpdateCertificateRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Requests/Certificate/UpdateCertificateRequest.php on line 7

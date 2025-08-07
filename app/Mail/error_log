@@ -1,0 +1,32 @@
+[02-Jun-2025 20:02:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Mail/PasswordExpiryMail.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Mail/PasswordExpiryMail.php on line 13
+[02-Jun-2025 23:15:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Mail/TemporaryPasswordMail.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Mail/TemporaryPasswordMail.php on line 13
+[25-Jul-2025 05:07:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Mail/PasswordExpiryMail.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Mail/PasswordExpiryMail.php on line 13
+[25-Jul-2025 05:12:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Mail/TemporaryPasswordMail.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Mail/TemporaryPasswordMail.php on line 13
+[25-Jul-2025 05:17:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Mail/TemporaryPasswordMail.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Mail/TemporaryPasswordMail.php on line 13
+[25-Jul-2025 05:35:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Mail/PasswordExpiryMail.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Mail/PasswordExpiryMail.php on line 13
+[04-Aug-2025 02:50:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Mail/PasswordExpiryMail.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Mail/PasswordExpiryMail.php on line 13
+[04-Aug-2025 21:45:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Mail/TemporaryPasswordMail.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Mail/TemporaryPasswordMail.php on line 13

@@ -1,0 +1,360 @@
+[15-May-2025 18:01:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/app.php on line 16
+[15-May-2025 18:04:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/session.php on line 21
+[15-May-2025 18:18:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/auth.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/auth.php on line 17
+[15-May-2025 18:32:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/services.php on line 18
+[15-May-2025 18:33:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/sanctum.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/sanctum.php on line 18
+[15-May-2025 18:33:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/mail.php on line 17
+[15-May-2025 18:33:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/queue.php on line 16
+[15-May-2025 18:39:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/database.php on line 19
+[15-May-2025 18:39:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/cache.php on line 18
+[15-May-2025 19:16:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/filesystems.php on line 16
+[15-May-2025 23:54:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/logging.php on line 21
+[17-May-2025 17:46:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/app.php on line 16
+[17-May-2025 18:03:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/session.php on line 21
+[17-May-2025 18:34:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/sanctum.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/sanctum.php on line 18
+[17-May-2025 18:34:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/services.php on line 18
+[17-May-2025 18:34:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/database.php on line 19
+[17-May-2025 18:37:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/cache.php on line 18
+[17-May-2025 18:38:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/queue.php on line 16
+[17-May-2025 18:38:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/mail.php on line 17
+[17-May-2025 18:57:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/auth.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/auth.php on line 17
+[17-May-2025 19:28:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/filesystems.php on line 16
+[17-May-2025 23:52:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/logging.php on line 21
+[19-May-2025 17:59:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/app.php on line 16
+[19-May-2025 19:27:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/database.php on line 19
+[19-May-2025 19:28:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/cache.php on line 18
+[19-May-2025 19:28:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/session.php on line 21
+[19-May-2025 23:51:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/config/logging.php on line 21
+[22-May-2025 23:46:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/filesystems.php on line 16
+[22-May-2025 23:48:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/cache.php on line 18
+[22-May-2025 23:50:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/services.php on line 18
+[22-May-2025 23:52:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/sanctum.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/sanctum.php on line 18
+[22-May-2025 23:53:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/queue.php on line 16
+[24-May-2025 08:36:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/mail.php on line 17
+[24-May-2025 17:04:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/auth.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/auth.php on line 17
+[24-May-2025 17:07:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/app.php on line 16
+[24-May-2025 19:46:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/database.php on line 19
+[24-May-2025 23:43:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/queue.php on line 16
+[24-May-2025 23:47:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/filesystems.php on line 16
+[25-May-2025 11:20:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/cache.php on line 18
+[26-May-2025 09:17:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/mail.php on line 17
+[26-May-2025 11:24:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/services.php on line 18
+[27-May-2025 04:58:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/sanctum.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/sanctum.php on line 18
+[30-May-2025 22:38:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/database.php on line 19
+[31-May-2025 00:51:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/queue.php on line 16
+[31-May-2025 03:25:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/auth.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/auth.php on line 17
+[31-May-2025 04:35:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/services.php on line 18
+[31-May-2025 04:45:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/mail.php on line 17
+[31-May-2025 07:00:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/sanctum.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/sanctum.php on line 18
+[31-May-2025 07:17:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/app.php on line 16
+[31-May-2025 07:27:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/session.php on line 21
+[31-May-2025 08:07:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/logging.php on line 21
+[31-May-2025 09:01:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/filesystems.php on line 16
+[18-Jul-2025 06:44:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/logging.php on line 21
+[21-Jul-2025 04:20:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/mail.php on line 17
+[21-Jul-2025 11:23:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/cache.php on line 18
+[21-Jul-2025 11:51:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/mail.php on line 17
+[21-Jul-2025 12:53:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/queue.php on line 16
+[21-Jul-2025 13:22:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/app.php on line 16
+[21-Jul-2025 16:52:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/cache.php on line 18
+[21-Jul-2025 17:02:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/session.php on line 21
+[21-Jul-2025 18:12:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/database.php on line 19
+[21-Jul-2025 21:53:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/logging.php on line 21
+[22-Jul-2025 01:00:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/filesystems.php on line 16
+[22-Jul-2025 01:12:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/services.php on line 18
+[22-Jul-2025 01:21:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/auth.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/auth.php on line 17
+[22-Jul-2025 02:12:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/sanctum.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/sanctum.php on line 18
+[22-Jul-2025 02:21:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/logging.php on line 21
+[22-Jul-2025 02:31:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/app.php on line 16
+[22-Jul-2025 02:41:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/mail.php on line 17
+[22-Jul-2025 03:41:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/filesystems.php on line 16
+[22-Jul-2025 04:51:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/queue.php on line 16
+[22-Jul-2025 06:31:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/sanctum.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/sanctum.php on line 18
+[22-Jul-2025 07:02:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/session.php on line 21
+[22-Jul-2025 08:41:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/auth.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/auth.php on line 17
+[22-Jul-2025 09:40:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/database.php on line 19
+[22-Jul-2025 10:02:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/services.php on line 18
+[23-Jul-2025 01:54:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/filesystems.php on line 16
+[23-Jul-2025 19:46:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/queue.php on line 16
+[31-Jul-2025 01:48:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/database.php on line 19
+[03-Aug-2025 23:32:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/session.php on line 21
+[03-Aug-2025 23:36:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/logging.php on line 21
+[04-Aug-2025 00:18:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/services.php on line 18
+[04-Aug-2025 00:22:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/mail.php on line 17
+[04-Aug-2025 02:44:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/app.php on line 16
+[04-Aug-2025 02:59:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/auth.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/auth.php on line 17
+[04-Aug-2025 03:03:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/sanctum.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/sanctum.php on line 18
+[04-Aug-2025 04:48:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/database.php on line 19
+[04-Aug-2025 04:49:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/queue.php on line 16
+[04-Aug-2025 05:50:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/cache.php on line 18
+[04-Aug-2025 07:17:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/aihika/public_html/vigil-frontend-testing/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/config/filesystems.php on line 16

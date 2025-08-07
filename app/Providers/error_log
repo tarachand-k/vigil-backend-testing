@@ -1,0 +1,16 @@
+[03-Jun-2025 03:00:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Providers/AppServiceProvider.php on line 7
+[25-Jul-2025 08:01:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Providers/AppServiceProvider.php on line 7
+[25-Jul-2025 10:53:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Providers/AppServiceProvider.php on line 7
+[04-Aug-2025 13:12:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Providers/AppServiceProvider.php on line 7

@@ -1,0 +1,56 @@
+[16-May-2025 04:43:34 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home1/aihika/public_html/vigil-frontend/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/tests/Feature/ExampleTest.php on line 8
+[18-May-2025 04:56:28 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home1/aihika/public_html/vigil-frontend/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend/tests/Feature/ExampleTest.php on line 8
+[02-Jun-2025 19:11:44 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php on line 8
+[07-Jun-2025 19:20:24 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php on line 8
+[08-Jun-2025 13:54:27 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php on line 8
+[15-Jun-2025 14:44:39 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php on line 8
+[16-Jun-2025 16:22:31 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php on line 8
+[21-Jun-2025 15:33:42 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php on line 8
+[24-Jun-2025 07:33:43 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php on line 8
+[29-Jun-2025 23:22:38 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php on line 8
+[05-Jul-2025 19:53:42 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php on line 8
+[25-Jul-2025 04:56:22 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php on line 8
+[25-Jul-2025 05:35:18 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php on line 8
+[04-Aug-2025 11:52:24 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/tests/Feature/ExampleTest.php on line 8

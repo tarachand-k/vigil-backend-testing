@@ -1,0 +1,100 @@
+[05-Jun-2025 11:09:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/UserResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/UserResource.php on line 8
+[05-Jun-2025 12:10:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/AppTypeResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/AppTypeResource.php on line 8
+[05-Jun-2025 13:30:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/CertificateResource.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/CertificateResource.php on line 10
+[05-Jun-2025 13:49:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ServerPairResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ServerPairResource.php on line 8
+[05-Jun-2025 14:46:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ServerPortResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ServerPortResource.php on line 8
+[05-Jun-2025 15:20:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ClientResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ClientResource.php on line 8
+[05-Jun-2025 15:23:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/LicenseResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/LicenseResource.php on line 8
+[05-Jun-2025 15:35:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/SystemSettingResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/SystemSettingResource.php on line 8
+[05-Jun-2025 18:44:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ServerResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ServerResource.php on line 8
+[05-Jun-2025 21:37:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ServerTypeResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ServerTypeResource.php on line 8
+[05-Jun-2025 23:27:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ActivityLogResource.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ActivityLogResource.php on line 7
+[05-Jun-2025 23:59:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/FileScanResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/FileScanResource.php on line 8
+[12-Jul-2025 16:20:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ServiceResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ServiceResource.php on line 8
+[04-Aug-2025 03:43:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/SystemSettingResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/SystemSettingResource.php on line 8
+[04-Aug-2025 10:23:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ClientResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ClientResource.php on line 8
+[04-Aug-2025 10:36:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ActivityLogResource.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ActivityLogResource.php on line 7
+[04-Aug-2025 12:15:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ServerPortResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ServerPortResource.php on line 8
+[04-Aug-2025 14:55:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/AppTypeResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/AppTypeResource.php on line 8
+[04-Aug-2025 15:42:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/UserResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/UserResource.php on line 8
+[04-Aug-2025 16:27:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ServerPairResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ServerPairResource.php on line 8
+[04-Aug-2025 17:31:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/FileScanResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/FileScanResource.php on line 8
+[04-Aug-2025 17:43:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/CertificateResource.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/CertificateResource.php on line 10
+[04-Aug-2025 19:18:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/LicenseResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/LicenseResource.php on line 8
+[04-Aug-2025 22:11:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ServerResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ServerResource.php on line 8
+[04-Aug-2025 22:50:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Resources\Json\JsonResource" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ServerTypeResource.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Http/Resources/ServerTypeResource.php on line 8

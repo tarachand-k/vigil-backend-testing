@@ -1,0 +1,16 @@
+[03-Jun-2025 03:00:43 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Validation\ValidationRule" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Rules/PasswordPolicy.php:9
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Rules/PasswordPolicy.php on line 9
+[25-Jul-2025 05:22:59 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Validation\ValidationRule" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Rules/PasswordPolicy.php:9
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Rules/PasswordPolicy.php on line 9
+[25-Jul-2025 05:33:46 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Validation\ValidationRule" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Rules/PasswordPolicy.php:9
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Rules/PasswordPolicy.php on line 9
+[04-Aug-2025 19:59:05 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Validation\ValidationRule" not found in /home1/aihika/public_html/vigil-frontend-testing/app/Rules/PasswordPolicy.php:9
+Stack trace:
+#0 {main}
+  thrown in /home1/aihika/public_html/vigil-frontend-testing/app/Rules/PasswordPolicy.php on line 9
