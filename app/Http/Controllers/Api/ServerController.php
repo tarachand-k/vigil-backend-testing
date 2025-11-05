@@ -14,13 +14,16 @@ use Illuminate\Http\Resources\Json\ResourceCollection;
 
 class ServerController extends Controller
 {
-    protected array $relations = ['client', 'appType', 'serverType', 'creator', 'ports', 'fileScans', 'services'];
+    protected array $relations = ['client', 'appType', 'serverType', 'creator', 'ports', 'fileScans', 'services', 'clientApplication'];
 
     public function __construct(
         private readonly ServerService $serverService
-    ) {}
+    )
+    {
+    }
 
-    public function index(Request $request): JsonResponse|ResourceCollection {
+    public function index(Request $request): JsonResponse|ResourceCollection
+    {
         $query = Server::withTrashed()
             ->with($this->getRelations())
             ->withCount(['ports', 'fileScans', 'services'])
@@ -51,40 +54,44 @@ class ServerController extends Controller
                     $query->whereDoesntHave('dcPair')->whereDoesntHave('drPair');
                 }
             });
-            
+
         $user = $request->user();
-                
+
         if ($user->role->value !== 'super_admin') {
             $query->where("client_id", $user->client_id);
         }
 
-        $result = $this->paginateOrGet($query->latest("id"));
+        $result = $query->latest("id")->get();
 
         return $this->respondWithResourceCollection(ServerResource::collection($result));
     }
 
-    public function store(CreateServerRequest $request): JsonResponse {
+    public function store(CreateServerRequest $request): JsonResponse
+    {
         $server = $this->serverService->create($request->validated(), $request->user());
         $server->load($this->getRelations());
 
         return $this->respondCreated(new ServerResource($server), 'Server created successfully.');
     }
 
-    public function show(Server $server): JsonResponse {
+    public function show(Server $server): JsonResponse
+    {
         $server->load($this->getRelations());
         $server->loadCount(['ports', 'fileScans', 'services']);
 
         return $this->respondWithResource(new ServerResource($server));
     }
 
-    public function update(UpdateServerRequest $request, Server $server): JsonResponse {
+    public function update(UpdateServerRequest $request, Server $server): JsonResponse
+    {
         $server = $this->serverService->update($server, $request->validated());
         $server->load($this->getRelations());
 
         return $this->respondUpdated(new ServerResource($server), 'Server updated successfully.');
     }
 
-    public function destroy(Server $server): JsonResponse {
+    public function destroy(Server $server): JsonResponse
+    {
         try {
             $this->serverService->delete($server);
             return $this->respondSuccess('Server deleted successfully.');
@@ -93,7 +100,8 @@ class ServerController extends Controller
         }
     }
 
-    public function getPairableServers(Request $request): JsonResponse {
+    public function getPairableServers(Request $request): JsonResponse
+    {
         $request->validate([
             'client_id' => ['required', 'exists:clients,id']
         ]);

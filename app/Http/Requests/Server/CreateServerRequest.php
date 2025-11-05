@@ -8,18 +8,21 @@ use Illuminate\Validation\Rules\Enum;
 
 class CreateServerRequest extends FormRequest
 {
-    public function authorize(): bool {
+    public function authorize(): bool
+    {
         return $this->user()->isAdmin();
     }
 
-    public function rules(): array {
+    public function rules(): array
+    {
         return [
             'client_id' => ['required', 'exists:clients,id'],
+            'client_application_id' => ['required', 'exists:client_applications,id'],
             'hostname' => [
                 'required',
                 'string',
                 'max:255',
-                'unique:servers,hostname,NULL,id,client_id,'.$this->client_id,
+                'unique:servers,hostname,NULL,id,client_id,' . $this->client_id,
             ],
             'ip_address' => ['required', 'ip'],
             'role' => ['required', new Enum(ServerRole::class)],
@@ -32,10 +35,13 @@ class CreateServerRequest extends FormRequest
         ];
     }
 
-    public function messages(): array {
+    public function messages(): array
+    {
         return [
             'client_id.required' => 'The client is required.',
             'client_id.exists' => 'The selected client does not exist.',
+            'client_application_id.required' => 'The client application is required.',
+            'client_application_id.exists' => 'The client application does not exist.',
             'hostname.required' => 'The hostname is required.',
             'hostname.unique' => 'This hostname already exists for the selected client.',
             'ip_address.required' => 'The IP address is required.',

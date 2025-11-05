@@ -4,6 +4,7 @@ use App\Http\Controllers\Api\ActivityLogController;
 use App\Http\Controllers\Api\AppTypeController;
 use App\Http\Controllers\Api\AuthController;
 use App\Http\Controllers\Api\CertificateController;
+use App\Http\Controllers\Api\ClientApplicationController;
 use App\Http\Controllers\Api\ClientController;
 use App\Http\Controllers\Api\CommandController;
 use App\Http\Controllers\Api\FileScanController;
@@ -48,6 +49,9 @@ Route::prefix('v1')->group(function () {
             Route::apiResource('clients.licenses', LicenseController::class);
             Route::apiResource('clients.certificates', CertificateController::class);
 
+            Route::apiResource('client-applications', ClientApplicationController::class);
+            Route::post('client-applications/{client_application}/toggle-status', [ClientApplicationController::class, 'toggleStatus']);
+
             // License validation (can remain top-level or be moved if specific context is always needed)
             Route::post('licenses/validate', [LicenseController::class, 'validate']);
 
@@ -82,8 +86,8 @@ Route::prefix('v1')->group(function () {
                 Route::put('/{system_setting}', [SystemSettingController::class, 'update']);
 
                 // Password Policy routes
-                Route::get('/password-policy/settings', [SystemSettingController::class, 'getPasswordPolicy']);
-                Route::put('/password-policy/settings', [SystemSettingController::class, 'updatePasswordPolicy']);
+                // Route::get('/password-policy/settings', [SystemSettingController::class, 'getPasswordPolicy']);
+                // Route::put('/password-policy/settings', [SystemSettingController::class, 'updatePasswordPolicy']);
             });
 
             Route::get("/activity-logs", ActivityLogController::class);

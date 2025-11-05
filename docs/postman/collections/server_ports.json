@@ -1,0 +1,218 @@
+{
+  "name": "Server Ports",
+  "item": [
+    {
+      "name": "List Server Ports",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/v1/server-ports?page=1&per_page=15&server_id=1&port_type=TCP",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "server-ports"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "1"
+            },
+            {
+              "key": "per_page",
+              "value": "15"
+            },
+            {
+              "key": "server_id",
+              "value": "1"
+            },
+            {
+              "key": "port_type",
+              "value": "TCP"
+            }
+          ]
+        },
+        "description": "Get a list of server ports with optional filtering"
+      },
+      "response": []
+    },
+    {
+      "name": "Get Server Port",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/v1/server-ports/1",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "server-ports",
+            "1"
+          ]
+        },
+        "description": "Get a specific server port by ID"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Server Port",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"server_id\": 1,\n  \"port_number\": 8080,\n  \"port_type\": \"TCP\",\n  \"description\": \"Application Port\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/v1/server-ports",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "server-ports"
+          ]
+        },
+        "description": "Create a new server port"
+      },
+      "response": []
+    },
+    {
+      "name": "Update Server Port",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"server_id\": 1,\n  \"port_number\": 8081,\n  \"port_type\": \"TCP\",\n  \"description\": \"Updated Application Port\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/v1/server-ports/1",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "server-ports",
+            "1"
+          ]
+        },
+        "description": "Update an existing server port"
+      },
+      "response": []
+    },
+    {
+      "name": "Delete Server Port",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/v1/server-ports/1",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "server-ports",
+            "1"
+          ]
+        },
+        "description": "Delete a server port"
+      },
+      "response": []
+    }
+  ],
+  "description": "Server Port management endpoints"
+} 

@@ -1,0 +1,20 @@
+{
+  "info": {
+    "name": "Vigil Frontend v2 API",
+    "description": "API collection for the Vigil Frontend v2 server monitoring and management system",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8000",
+      "type": "string"
+    },
+    {
+      "key": "auth_token",
+      "value": "your_auth_token_here",
+      "type": "string"
+    }
+  ]
+} 

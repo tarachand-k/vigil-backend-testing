@@ -4,13 +4,15 @@ use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
 
-return new class extends Migration
-{
+return new class extends Migration {
     public function up(): void
     {
         Schema::create('servers', function (Blueprint $table) {
             $table->id();
+
             $table->foreignId('client_id')->constrained()->cascadeOnDelete();
+            $table->foreignId('client_application_id')->constrained('client_applications')->cascadeOnDelete();
+
             $table->string('hostname');
             $table->string('ip_address');
             $table->enum('role', ['DC', 'DR', 'STANDALONE'])->default('STANDALONE');
@@ -23,7 +25,7 @@ return new class extends Migration
             $table->foreignId('created_by')->constrained('users');
             $table->timestamps();
             $table->softDeletes();
-            
+
             $table->unique(['client_id', 'hostname']);
         });
     }
@@ -32,4 +34,4 @@ return new class extends Migration
     {
         Schema::dropIfExists('servers');
     }
-}; 
+};

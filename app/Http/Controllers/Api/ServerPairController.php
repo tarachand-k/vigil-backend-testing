@@ -18,9 +18,12 @@ class ServerPairController extends Controller
 
     public function __construct(
         private readonly ServerPairService $serverPairService
-    ) {}
+    )
+    {
+    }
 
-    public function index(Request $request): JsonResponse|ResourceCollection {
+    public function index(Request $request): JsonResponse|ResourceCollection
+    {
         $query = ServerPair::withTrashed()
             ->with($this->getRelations())
             ->when($request->client_id, function ($query, $clientId) {
@@ -32,39 +35,43 @@ class ServerPairController extends Controller
             ->when($request->dr_server_id, function ($query, $drServerId) {
                 $query->where('dr_server_id', $drServerId);
             });
-            
+
         $user = $request->user();
-                
+
         if ($user->role->value !== 'super_admin') {
             $query->where("client_id", $user->client_id);
         }
 
-        $result = $this->paginateOrGet($query->latest("id"));
+        $result = $query->latest("id")->get();
 
         return $this->respondWithResourceCollection(ServerPairResource::collection($result));
     }
 
-    public function store(CreateServerPairRequest $request): JsonResponse {
+    public function store(CreateServerPairRequest $request): JsonResponse
+    {
         $serverPair = $this->serverPairService->create($request->validated(), $request->user());
         $serverPair->load($this->getRelations());
 
         return $this->respondCreated(new ServerPairResource($serverPair), 'Server pair created successfully.');
     }
 
-    public function show(ServerPair $serverPair): JsonResponse {
+    public function show(ServerPair $serverPair): JsonResponse
+    {
         $serverPair->load($this->getRelations());
 
         return $this->respondWithResource(new ServerPairResource($serverPair));
     }
 
-    public function update(UpdateServerPairRequest $request, ServerPair $serverPair): JsonResponse {
+    public function update(UpdateServerPairRequest $request, ServerPair $serverPair): JsonResponse
+    {
         $serverPair = $this->serverPairService->update($serverPair, $request->validated());
         $serverPair->load($this->getRelations());
 
         return $this->respondUpdated(new ServerPairResource($serverPair), 'Server pair updated successfully.');
     }
 
-    public function destroy(ServerPair $serverPair): JsonResponse {
+    public function destroy(ServerPair $serverPair): JsonResponse
+    {
         $this->serverPairService->delete($serverPair);
 
         return $this->respondSuccess('Server pair deleted successfully.');

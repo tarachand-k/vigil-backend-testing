@@ -1,0 +1,203 @@
+{
+  "name": "System Settings",
+  "item": [
+    {
+      "name": "List System Settings",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/v1/system-settings",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "system-settings"
+          ]
+        },
+        "description": "Get a list of all system settings (Super Admin only)"
+      },
+      "response": []
+    },
+    {
+      "name": "Get System Setting",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/v1/system-settings/system.app_name",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "system-settings",
+            "system.app_name"
+          ]
+        },
+        "description": "Get a specific system setting by key (Super Admin only)"
+      },
+      "response": []
+    },
+    {
+      "name": "Update System Setting",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"value\": \"Vigil Frontend Updated\",\n  \"description\": \"Application name (updated)\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/v1/system-settings/system.app_name",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "system-settings",
+            "system.app_name"
+          ]
+        },
+        "description": "Update a system setting (Super Admin only)"
+      },
+      "response": []
+    },
+    {
+      "name": "Get Password Policy",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/v1/system-settings/password-policy/settings",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "system-settings",
+            "password-policy",
+            "settings"
+          ]
+        },
+        "description": "Get password policy settings (Super Admin only)"
+      },
+      "response": []
+    },
+    {
+      "name": "Update Password Policy",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"password_expiry_days\": 60,\n  \"password_history_count\": 5,\n  \"min_password_length\": 10,\n  \"require_uppercase\": true,\n  \"require_lowercase\": true,\n  \"require_number\": true,\n  \"require_special_char\": true\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/v1/system-settings/password-policy/settings",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "system-settings",
+            "password-policy",
+            "settings"
+          ]
+        },
+        "description": "Update password policy settings (Super Admin only)"
+      },
+      "response": []
+    }
+  ],
+  "description": "System Settings management endpoints (Super Admin access required)"
+} 

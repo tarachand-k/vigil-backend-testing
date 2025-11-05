@@ -18,9 +18,12 @@ class ClientController extends Controller
 
     public function __construct(
         private readonly ClientService $clientService
-    ) {}
+    )
+    {
+    }
 
-    public function index(Request $request): JsonResponse|ResourceCollection {
+    public function index(Request $request): JsonResponse|ResourceCollection
+    {
         $query = Client::withTrashed()
             ->with($this->getRelations())
             ->when($request->search, function ($query, $search) {
@@ -32,38 +35,42 @@ class ClientController extends Controller
             ->when($request->has('is_active'), function ($query) use ($request) {
                 $query->where('is_active', $request->boolean('is_active'));
             });
-            
+
         $user = $request->user();
-                
+
         if ($user->role->value !== 'super_admin') {
             $query->where("id", $user->client_id);
         }
 
-        $result = $this->paginateOrGet($query->latest("id"));
+        $result = $query->latest("id")->get();
 
         return $this->respondWithResourceCollection(ClientResource::collection($result));
     }
 
-    public function store(CreateClientRequest $request): JsonResponse {
+    public function store(CreateClientRequest $request): JsonResponse
+    {
         $client = $this->clientService->create($request->validated());
         $client->load($this->getRelations());
 
         return $this->respondCreated(new ClientResource($client));
     }
 
-    public function show(Client $client): JsonResponse {
+    public function show(Client $client): JsonResponse
+    {
         $client->load($this->getRelations());
         return $this->respondWithResource(new ClientResource($client));
     }
 
-    public function update(UpdateClientRequest $request, Client $client): JsonResponse {
+    public function update(UpdateClientRequest $request, Client $client): JsonResponse
+    {
         $client = $this->clientService->update($client, $request->validated());
         $client->load($this->getRelations());
 
         return $this->respondUpdated(new ClientResource($client));
     }
 
-    public function destroy(Client $client): JsonResponse {
+    public function destroy(Client $client): JsonResponse
+    {
         try {
             $this->clientService->delete($client);
             return $this->respondSuccess('Client deleted successfully.');
@@ -72,7 +79,8 @@ class ClientController extends Controller
         }
     }
 
-    public function toggleStatus(Client $client): JsonResponse {
+    public function toggleStatus(Client $client): JsonResponse
+    {
         $client = $this->clientService->toggleStatus($client);
         $client->load($this->getRelations());
 

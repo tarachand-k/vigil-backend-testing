@@ -1,0 +1,222 @@
+{
+  "name": "File Scans",
+  "item": [
+    {
+      "name": "List File Scans",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/v1/file-scans?page=1&per_page=15&server_id=1&is_critical=true&is_excluded=false",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "file-scans"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "1"
+            },
+            {
+              "key": "per_page",
+              "value": "15"
+            },
+            {
+              "key": "server_id",
+              "value": "1"
+            },
+            {
+              "key": "is_critical",
+              "value": "true"
+            },
+            {
+              "key": "is_excluded",
+              "value": "false"
+            }
+          ]
+        },
+        "description": "Get a list of file scans with optional filtering"
+      },
+      "response": []
+    },
+    {
+      "name": "Get File Scan",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/v1/file-scans/1",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "file-scans",
+            "1"
+          ]
+        },
+        "description": "Get a specific file scan by ID"
+      },
+      "response": []
+    },
+    {
+      "name": "Create File Scan",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"server_id\": 1,\n  \"path\": \"/var/log/syslog\",\n  \"is_excluded\": false,\n  \"is_critical\": true,\n  \"description\": \"System Log Scan\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/v1/file-scans",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "file-scans"
+          ]
+        },
+        "description": "Create a new file scan configuration"
+      },
+      "response": []
+    },
+    {
+      "name": "Update File Scan",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"server_id\": 1,\n  \"path\": \"/var/log/syslog\",\n  \"is_excluded\": false,\n  \"is_critical\": false,\n  \"description\": \"Updated System Log Scan\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/v1/file-scans/1",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "file-scans",
+            "1"
+          ]
+        },
+        "description": "Update an existing file scan configuration"
+      },
+      "response": []
+    },
+    {
+      "name": "Delete File Scan",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/v1/file-scans/1",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "file-scans",
+            "1"
+          ]
+        },
+        "description": "Delete a file scan configuration"
+      },
+      "response": []
+    }
+  ],
+  "description": "File Scan management endpoints"
+} 

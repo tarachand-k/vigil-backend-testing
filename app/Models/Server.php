@@ -11,11 +11,13 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Database\Eloquent\Relations\HasOne;
 use Illuminate\Database\Eloquent\SoftDeletes;
 
-class Server extends Model {
+class Server extends Model
+{
     use HasFactory, Filterable, SoftDeletes;
 
     public $filterFields = [
         'client_id',
+        'client_application_id',
         'hostname',
         'ip_address',
         'role',
@@ -30,6 +32,7 @@ class Server extends Model {
 
     protected $fillable = [
         'client_id',
+        'client_application_id',
         'hostname',
         'ip_address',
         'role',
@@ -49,31 +52,38 @@ class Server extends Model {
         'role' => ServerRole::class
     ];
 
-    public function client(): BelongsTo {
+    public function client(): BelongsTo
+    {
         return $this->belongsTo(Client::class);
     }
 
-    public function appType(): BelongsTo {
+    public function appType(): BelongsTo
+    {
         return $this->belongsTo(AppType::class);
     }
 
-    public function serverType(): BelongsTo {
+    public function serverType(): BelongsTo
+    {
         return $this->belongsTo(ServerType::class);
     }
 
-    public function creator(): BelongsTo {
+    public function creator(): BelongsTo
+    {
         return $this->belongsTo(User::class, 'created_by');
     }
 
-    public function dcPair(): HasOne {
+    public function dcPair(): HasOne
+    {
         return $this->hasOne(ServerPair::class, 'dc_server_id');
     }
 
-    public function drPair(): HasOne {
+    public function drPair(): HasOne
+    {
         return $this->hasOne(ServerPair::class, 'dr_server_id');
     }
 
-    public function getPairAttribute() {
+    public function getPairAttribute()
+    {
         if ($this->role === ServerRole::DC) {
             return $this->dcPair;
         } elseif ($this->role === ServerRole::DR) {
@@ -82,7 +92,8 @@ class Server extends Model {
         return null; // STANDALONE servers or other roles won't have a pair this way
     }
 
-    public function getPairedServerAttribute() {
+    public function getPairedServerAttribute()
+    {
         if (!$this->pair) {
             return null;
         }
@@ -98,31 +109,43 @@ class Server extends Model {
         return null;
     }
 
-    public function ports(): HasMany {
+    public function ports(): HasMany
+    {
         return $this->hasMany(ServerPort::class);
     }
 
-    public function fileScans(): HasMany {
+    public function fileScans(): HasMany
+    {
         return $this->hasMany(FileScan::class);
     }
 
-    public function services(): HasMany {
+    public function services(): HasMany
+    {
         return $this->hasMany(Service::class);
     }
 
-    public function isPaired(): bool {
+    public function isPaired(): bool
+    {
         return $this->role->isPaired() && $this->pair !== null;
     }
 
-    public function isStandalone(): bool {
+    public function isStandalone(): bool
+    {
         return $this->role === ServerRole::STANDALONE;
     }
 
-    public function isDC(): bool {
+    public function isDC(): bool
+    {
         return $this->role === ServerRole::DC;
     }
 
-    public function isDR(): bool {
+    public function isDR(): bool
+    {
         return $this->role === ServerRole::DR;
+    }
+
+    public function clientApplication(): BelongsTo
+    {
+        return $this->belongsTo(ClientApplication::class, 'client_application_id');
     }
 }

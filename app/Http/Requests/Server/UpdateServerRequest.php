@@ -9,13 +9,16 @@ use Illuminate\Validation\Rules\Enum;
 
 class UpdateServerRequest extends FormRequest
 {
-    public function authorize(): bool {
+    public function authorize(): bool
+    {
         return $this->user()->isAdmin();
     }
 
-    public function rules(): array {
+    public function rules(): array
+    {
         return [
             'client_id' => ['sometimes', 'exists:clients,id'],
+            'client_application_id' => ['sometimes', 'exists:client_applications,id'],
             'hostname' => [
                 'sometimes',
                 'string',
@@ -35,9 +38,11 @@ class UpdateServerRequest extends FormRequest
         ];
     }
 
-    public function messages(): array {
+    public function messages(): array
+    {
         return [
             'client_id.exists' => 'The selected client does not exist.',
+            'client_application_id.exists' => 'The selected application does not exist.',
             'hostname.unique' => 'This hostname already exists for the selected client.',
             'ip_address.ip' => 'Please enter a valid IP address.',
             'app_type_id.exists' => 'The selected application type does not exist.',
